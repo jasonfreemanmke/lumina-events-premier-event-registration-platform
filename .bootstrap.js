@@ -77,7 +77,11 @@ function updateWranglerJsonc() {
 }
 
 function runSetupCommands() {
-    const commands = [];
+    const commands = [
+    "bun add react-qr-code@^2.0.0",
+    "bun add react-confetti@^6.1.0",
+    "bun add react-credit-cards-2@^1.0.0"
+];
     
     if (commands.length === 0) {
         console.log('⊘ No setup commands to run');
