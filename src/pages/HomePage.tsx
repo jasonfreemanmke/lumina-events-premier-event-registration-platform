@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { Calendar, MapPin, ArrowRight, Users, Clock, ChevronDown, Star, Zap, Globe } from 'lucide-react';
+import { Calendar, MapPin, ArrowRight, Users, Clock, ChevronDown, Star, Zap, Globe, User } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { RegistrationWizard } from '@/components/registration/RegistrationWizard';
@@ -46,7 +46,7 @@ export function HomePage() {
           {/* Background Effects */}
           <div className="absolute inset-0 bg-gradient-mesh opacity-30 dark:opacity-20 pointer-events-none" />
           <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay pointer-events-none" />
-          <motion.div 
+          <motion.div
             style={{ y: heroY, opacity: heroOpacity }}
             className="container px-4 mx-auto relative z-10 text-center"
           >
@@ -66,17 +66,17 @@ export function HomePage() {
                 Join 5,000+ developers, designers, and creators for three days of inspiration, learning, and connection.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Button 
-                  size="lg" 
+                <Button
+                  size="lg"
                   className="btn-gradient text-lg px-8 py-6 rounded-full w-full sm:w-auto group"
                   onClick={() => setIsWizardOpen(true)}
                 >
                   Register Now
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
-                <Button 
-                  variant="outline" 
-                  size="lg" 
+                <Button
+                  variant="outline"
+                  size="lg"
                   className="text-lg px-8 py-6 rounded-full w-full sm:w-auto backdrop-blur-sm bg-background/50"
                 >
                   View Agenda
@@ -84,7 +84,7 @@ export function HomePage() {
               </div>
             </motion.div>
           </motion.div>
-          <motion.div 
+          <motion.div
             animate={{ y: [0, 10, 0] }}
             transition={{ duration: 2, repeat: Infinity }}
             className="absolute bottom-10 left-1/2 -translate-x-1/2 text-muted-foreground"
@@ -102,7 +102,7 @@ export function HomePage() {
                 { label: "Workshops", value: "25+", icon: Zap },
                 { label: "Hours", value: "72", icon: Clock },
               ].map((stat, i) => (
-                <motion.div 
+                <motion.div
                   key={i}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -136,8 +136,8 @@ export function HomePage() {
                   className="group relative"
                 >
                   <div className="aspect-[3/4] overflow-hidden rounded-2xl bg-muted mb-4 relative">
-                    <img 
-                      src={speaker.image} 
+                    <img
+                      src={speaker.image}
                       alt={speaker.name}
                       className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
                     />
@@ -212,8 +212,8 @@ export function HomePage() {
             <p className="text-xl md:text-2xl text-white/80 mb-10 max-w-2xl mx-auto">
               Secure your spot today. Tickets are selling fast!
             </p>
-            <Button 
-              size="lg" 
+            <Button
+              size="lg"
               variant="secondary"
               className="text-lg px-10 py-8 rounded-full shadow-2xl hover:scale-105 transition-transform text-primary font-bold"
               onClick={() => setIsWizardOpen(true)}
