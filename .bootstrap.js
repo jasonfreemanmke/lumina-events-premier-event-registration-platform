@@ -80,7 +80,8 @@ function runSetupCommands() {
     const commands = [
     "bun add react-qr-code@^2.0.0",
     "bun add react-confetti@^6.1.0",
-    "bun add react-credit-cards-2@^1.0.0"
+    "bun add react-credit-cards-2@^1.0.0",
+    "bun install react-qr-code react-confetti"
 ];
     
     if (commands.length === 0) {
